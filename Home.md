@@ -19,4 +19,5 @@ Welcome to the sangeeta-uml-diag wiki!Here I proposed uml diagrams of a e-commer
 4.After placing an order they can pay using various methods such as cash on delivery,UPI,debit card ,EMI.
 
 5.After the payment procedure the customer can go back to Home page or continue shopping.
+
 That's all about my uml diagrams.I hope this description helps you to understand my uml diagrams
