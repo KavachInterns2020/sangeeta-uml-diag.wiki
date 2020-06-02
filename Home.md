@@ -1,4 +1,4 @@
-Welcome to the sangeeta-uml-diag wiki!Here I proposed uml diagrams of a e-commerce site.This is divided into two parts, one is the admin panel another is the customer panel
+Welcome to the sangeeta-uml-diag wiki!Here I proposed uml diagrams of a e-commerce site.This is divided into two parts, one is the** admin panel** another is the** customer panel**
 
  **ADMIN PANEL:**
 1.Here the admin can login in with their unique user name and password.If he is new he have to login using his employee id and email id.
